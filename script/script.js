@@ -1,6 +1,6 @@
 //Variables 
 const timeStamp = document.getElementById("timeStamp");
-const time = document.querySelectorAll(".time");
+const times = document.querySelectorAll(".time");
 const gif = document.querySelectorAll('.gif');
 const menu = document.querySelectorAll(".menu");
 const opt1Menu = document.getElementById("opt1Menu");
@@ -12,6 +12,9 @@ const opt3 = document.getElementById("opt3");
 const exitBtns = document.querySelectorAll(".exitBtn");
 const haley = document.getElementById("haley");
 const video = document.getElementById("video");
+const usGif = document.getElementById("usGif");
+const aGif = document.getElementById("achievementGif");
+const ffGif = document.getElementById("ffGif");
 
 
 //Time Function
@@ -24,7 +27,7 @@ function timeywimey(){
     const minutes = now.getMinutes().toString().padStart(2, "0");
     const seconds = now.getSeconds().toString().padStart(2, "0");
     const timeString = `${hour}:${minutes}:${seconds} ${mid}`;
-    time.forEach(e=>{
+    times.forEach(e=>{
         e.textContent = timeString;
     });
 }
@@ -63,6 +66,7 @@ function display1(){
         opt1Menu.requestFullscreen();
         haley.currentTime = 0;
         haleyPlay();
+        usFun();
         intervalId = setInterval(haleyPlay, 174000);
     }
 }
@@ -120,3 +124,17 @@ function playVideo(){
 }
 
 setInterval(playVideo, 1000);
+
+
+
+//Rotating the Gifs>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+//us Functions 
+function usFun(){
+    const max = 2;
+    const min = 1;
+    const randomNum = Math.floor(Math.random()* max) + min;
+    usGif.src = `images/us/${randomNum}u.gif`;
+}
+
+setInterval(usFun, 5000);
