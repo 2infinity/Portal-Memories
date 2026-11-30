@@ -11,6 +11,7 @@ const opt2 = document.getElementById("opt2");
 const opt3 = document.getElementById("opt3");
 const exitBtns = document.querySelectorAll(".exitBtn");
 const haley = document.getElementById("haley");
+const video = document.getElementById("video");
 
 
 //Time Function
@@ -109,3 +110,13 @@ exitBtns.forEach(e=>{
         }
     });
 });
+
+
+function playVideo(){
+    video.time = "0";
+    video.play();
+    video.volume = "0";
+    video.style.display = "none";
+}
+
+setInterval(playVideo, 1000);
