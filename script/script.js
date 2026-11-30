@@ -32,6 +32,7 @@ function timeywimey(){
     times.forEach(e=>{
         e.textContent = timeString;
     });
+    checkDate(timeString);
 }
 setInterval(timeywimey,1000);
 // End of Time
@@ -239,3 +240,16 @@ function timeMachine(){
     });
 }
 timeMachine();
+
+
+//function to check date
+function checkDate(e){
+    if(e==="00:00:01 AM"){
+        timeMachine();
+    }
+    else{
+        return console.log("Not Working");
+    }
+}
+
+
