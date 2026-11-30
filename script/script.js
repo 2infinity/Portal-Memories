@@ -16,6 +16,7 @@ const usGif = document.getElementById("usGif");
 const aGif = document.getElementById("achievementGif");
 const ffGif = document.getElementById("ffGif");
 const dateStamp = document.getElementById("dateStamp");
+const dateClass = document.querySelectorAll(".date");
 
 
 //Time Function
@@ -233,6 +234,8 @@ function timeMachine(){
         }
     }
     const dateString = `${day()} ${month()} ${dayNumber} ${year}`;
-    dateStamp.textContent = dateString;
+    dateClass.forEach(e=>{
+        e.textContent = dateString;
+    });
 }
 timeMachine();
