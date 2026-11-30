@@ -79,6 +79,7 @@ function display2(){
     else{
         opt2Menu.style.display = "block";
         opt2Menu.requestFullscreen();
+        aFun();
     }
 }
 
@@ -90,6 +91,7 @@ function display3(){
     else{
         opt3Menu.style.display = "block";
         opt3Menu.requestFullscreen();
+        ffFun();
     }
 }
 
