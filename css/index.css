@@ -90,3 +90,7 @@ body{
     bottom: 0px;
 
 }
+
+#video{
+    display: none;
+}

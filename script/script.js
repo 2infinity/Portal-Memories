@@ -120,7 +120,6 @@ function playVideo(){
     video.time = "0";
     video.play();
     video.volume = "0";
-    video.style.display = "none";
 }
 
 setInterval(playVideo, 1000);
@@ -134,7 +133,25 @@ function usFun(){
     const max = 2;
     const min = 1;
     const randomNum = Math.floor(Math.random()* max) + min;
-    usGif.src = `images/us/${randomNum}u.gif`;
+    usGif.src = `images/us/${randomNum}.gif`;
 }
 
-setInterval(usFun, 5000);
+setInterval(usFun, 15000);
+
+//Achievement Function
+function aFun(){
+    const max = 3;
+    const min = 1;
+    const randomNum = Math.floor(Math.random() * max) + min;
+    aGif.src = `images/achievments/${randomNum}.gif`;
+}
+
+
+
+//Family & Friends Function 
+function ffFun(){
+    const max = 6;
+    const min = 1;
+    const randomNum = Math.floor(Math.random() * max) + min;
+    ffGif.src = `images/Friends & Family/${randomNum}.gif`;
+}
