@@ -8,7 +8,7 @@ body{
 .timeContainer{
     padding: 10px;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     flex-wrap: wrap;
     position: fixed;
     bottom: 5px;
@@ -85,7 +85,7 @@ body{
 }
 
 .time{
-    font-size: 60px;
+    font-size: 75px;
     right: 5px;
     bottom: 0px;
     color: cyan;

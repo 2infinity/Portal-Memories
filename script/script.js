@@ -15,6 +15,7 @@ const video = document.getElementById("video");
 const usGif = document.getElementById("usGif");
 const aGif = document.getElementById("achievementGif");
 const ffGif = document.getElementById("ffGif");
+const dateStamp = document.getElementById("dateStamp");
 
 
 //Time Function
@@ -159,3 +160,79 @@ function ffFun(){
 }
 
 setInterval(ffFun, 15000);
+
+
+
+//Date Stamp
+function timeMachine(){
+    const now = new Date();
+    const dayNumber = now.getDate();
+    const monthNumber = now.getMonth() + 1;
+    const year = now.getFullYear();
+    const dayWeek = now.getUTCDay();
+
+    const day = ()=>{
+        if(dayWeek===0){
+            return "Sunday";
+        }
+        else if(dayWeek===1){
+            return "Monday";
+        }
+        else if(dayWeek===2){
+            return "Tuesday";
+        }
+        else if(dayWeek===3){
+            return "Wednesday";
+        }
+        else if(dayWeek===4){
+            return "Thursday";
+        }
+        else if(dayWeek===5){
+            return "Friday";
+        }
+        else if(dayWeek===6){
+            return "Saturday";
+        }
+    }
+    const month = ()=>{
+        if(monthNumber===1){
+            return "January";
+        }
+        else if (monthNumber===2){
+            return "Febuary";
+        }
+        else if (monthNumber===3){
+            return "March";
+        }
+        else if (monthNumber===4){
+            return "April";
+        }
+        else if (monthNumber===5){
+            return "May";
+        }
+        else if (monthNumber===6){
+            return "June";
+        }
+        else if (monthNumber===7){
+            return "July";
+        }
+        else if (monthNumber===8){
+            return "August";
+        }
+        else if (monthNumber===9){
+            return "September";
+        }
+        else if (monthNumber===10){
+            return "October";
+        }
+        else if (monthNumber===11){
+            return "November";
+        }
+        else if (monthNumber===12){
+            return "December";
+        }
+    }
+    const dateString = `${day()} ${month()} ${dayNumber} ${year}`;
+    dateStamp.textContent = dateString;
+}
+timeMachine();
