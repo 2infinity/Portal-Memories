@@ -146,7 +146,7 @@ function aFun(){
     aGif.src = `images/achievments/${randomNum}.gif`;
 }
 
-
+setInterval(aFun, 15000);
 
 //Family & Friends Function 
 function ffFun(){
@@ -155,3 +155,5 @@ function ffFun(){
     const randomNum = Math.floor(Math.random() * max) + min;
     ffGif.src = `images/Friends & Family/${randomNum}.gif`;
 }
+
+setInterval(ffFun, 15000);
