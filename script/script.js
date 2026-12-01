@@ -23,9 +23,9 @@ const dateClass = document.querySelectorAll(".date");
 function timeywimey(){
     const now = new Date();
     let hour = now.getHours();
+    const mid = hour>=12?"PM":"AM";
     hour = hour%12;
     hour = hour.toString().padStart(2, "0");
-    const mid = hour>=12?"PM":"AM";
     const minutes = now.getMinutes().toString().padStart(2, "0");
     const seconds = now.getSeconds().toString().padStart(2, "0");
     const timeString = `${hour}:${minutes}:${seconds} ${mid}`;
@@ -171,7 +171,9 @@ function timeMachine(){
     const dayNumber = now.getDate();
     const monthNumber = now.getMonth() + 1;
     const year = now.getFullYear();
-    const dayWeek = now.getUTCDay();
+    const dayWeek = now.getDay();
+
+    console.log(dayWeek);
 
     const day = ()=>{
         if(dayWeek===0){
@@ -248,7 +250,7 @@ function checkDate(e){
         timeMachine();
     }
     else{
-        return console.log("Not Working");
+        return console.log("Everything is working");
     }
 }
 
