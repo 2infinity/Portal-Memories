@@ -135,7 +135,7 @@ setInterval(playVideo, 1000);
 
 //us Functions 
 function usFun(){
-    const max = 2;
+    const max = 5;
     const min = 1;
     const randomNum = Math.floor(Math.random()* max) + min;
     usGif.src = `images/us/${randomNum}.gif`;
@@ -169,13 +169,15 @@ setInterval(ffFun, 15000);
 function timeMachine(){
     const now = new Date();
     const dayNumber = now.getDate();
-    const monthNumber = now.getMonth() + 1;
+    const monthNumber = now.getMonth();
     const year = now.getFullYear();
     const dayWeek = now.getDay();
     const week = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
     const day = week[dayWeek];
     const monthArray = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
     const month = monthArray[monthNumber];
+    console.log(month)
+    console.log(monthNumber);
 
     
     const dateString = `${day} ${month} ${dayNumber} ${year}`;
