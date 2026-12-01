@@ -172,71 +172,13 @@ function timeMachine(){
     const monthNumber = now.getMonth() + 1;
     const year = now.getFullYear();
     const dayWeek = now.getDay();
+    const week = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    const day = week[dayWeek];
+    const monthArray = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    const month = monthArray[monthNumber];
 
-    console.log(dayWeek);
-
-    const day = ()=>{
-        if(dayWeek===0){
-            return "Sunday";
-        }
-        else if(dayWeek===1){
-            return "Monday";
-        }
-        else if(dayWeek===2){
-            return "Tuesday";
-        }
-        else if(dayWeek===3){
-            return "Wednesday";
-        }
-        else if(dayWeek===4){
-            return "Thursday";
-        }
-        else if(dayWeek===5){
-            return "Friday";
-        }
-        else if(dayWeek===6){
-            return "Saturday";
-        }
-    }
-    const month = ()=>{
-        if(monthNumber===1){
-            return "January";
-        }
-        else if (monthNumber===2){
-            return "Febuary";
-        }
-        else if (monthNumber===3){
-            return "March";
-        }
-        else if (monthNumber===4){
-            return "April";
-        }
-        else if (monthNumber===5){
-            return "May";
-        }
-        else if (monthNumber===6){
-            return "June";
-        }
-        else if (monthNumber===7){
-            return "July";
-        }
-        else if (monthNumber===8){
-            return "August";
-        }
-        else if (monthNumber===9){
-            return "September";
-        }
-        else if (monthNumber===10){
-            return "October";
-        }
-        else if (monthNumber===11){
-            return "November";
-        }
-        else if (monthNumber===12){
-            return "December";
-        }
-    }
-    const dateString = `${day()} ${month()} ${dayNumber} ${year}`;
+    
+    const dateString = `${day} ${month} ${dayNumber} ${year}`;
     dateClass.forEach(e=>{
         e.textContent = dateString;
     });
