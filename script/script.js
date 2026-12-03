@@ -145,7 +145,7 @@ setInterval(usFun, 15000);
 
 //Achievement Function
 function aFun(){
-    const max = 3;
+    const max = 7;
     const min = 1;
     const randomNum = Math.floor(Math.random() * max) + min;
     aGif.src = `images/achievments/${randomNum}.gif`;
@@ -155,13 +155,13 @@ setInterval(aFun, 15000);
 
 //Family & Friends Function 
 function ffFun(){
-    const max = 6;
+    const max = 8;
     const min = 1;
     const randomNum = Math.floor(Math.random() * max) + min;
     ffGif.src = `images/Friends & Family/${randomNum}.gif`;
 }
 
-setInterval(ffFun, 15000);
+setInterval(ffFun, 20000);
 
 
 
