@@ -193,8 +193,11 @@ function checkDate(e){
     if(e==="00:00:01 AM"){
         timeMachine();
     }
+    else if(e==="00:00:02 AM"){
+        timeMachine();
+    }
     else{
-        return console.log("Everything is working");
+        return 
     }
 }
 
