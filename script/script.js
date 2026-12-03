@@ -135,7 +135,7 @@ setInterval(playVideo, 1000);
 
 //us Functions 
 function usFun(){
-    const max = 5;
+    const max = 15;
     const min = 1;
     const randomNum = Math.floor(Math.random()* max) + min;
     usGif.src = `images/us/${randomNum}.gif`;
