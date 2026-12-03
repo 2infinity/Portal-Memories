@@ -148,7 +148,7 @@ function aFun(){
     const max = 7;
     const min = 1;
     const randomNum = Math.floor(Math.random() * max) + min;
-    aGif.src = `images/achievments/${randomNum}.gif`;
+    aGif.src = `images/you/${randomNum}.gif`;
 }
 
 setInterval(aFun, 15000);
